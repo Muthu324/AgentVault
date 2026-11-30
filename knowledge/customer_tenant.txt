@@ -1,0 +1,11 @@
+tenant_id = tenant_1
+Customer: Muthu
+Invoice Number: INV-200
+Amount: $20,000
+Status: Completed
+
+tenant_id = tenant_2
+Customer: Dinesh
+Invoice Number: INV-202
+Amount: $15,000
+Status: pending
